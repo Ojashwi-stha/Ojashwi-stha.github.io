@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard Awareness Site | Ojashwi Shrestha</title>
+<meta name="description" content="An accessible, multilingual phishing-awareness website in English, Spanish and Nepali. CM130 capstone at Washburn University.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="logo"><span class="logo__text">Shrestha Portfolio</span></a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="index.html#work">Back to work</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="container">
+    <article class="case" aria-labelledby="pgs-title">
+      <div class="case__meta">
+        <p class="tag">Web development · Accessibility · Localization · Fall 2026</p>
+        <h1 id="pgs-title" class="case__title">PhishGuard Awareness Site</h1>
+        <p class="case__sub">An accessible, multilingual website that teaches students and everyday internet users to recognize suspicious messages and respond safely. It is the educational companion to my PhishGuard phishing-email detector.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Design, writing and code</dd></div>
+          <div><dt>Course</dt><dd>CM130 Web Development capstone, Washburn University</dd></div>
+          <div><dt>Stack</dt><dd>HTML5, CSS, JavaScript, PHP</dd></div>
+        </dl>
+        <h2 class="case__h">What I built</h2>
+        <ul class="ticks">
+          <li>An interactive warning-signs lesson with a fictional phishing email and five clues that expand on click.</li>
+          <li>A five-question scenario quiz (text, email, phone call, look-alike domain, fake portal) with scoring, explanations, validation and reset.</li>
+          <li>A captioned video guide and an audio guide with a full on-page transcript.</li>
+          <li>A feedback form with a PHP handler that sanitizes input.</li>
+          <li>Three subsites: US/English, Mexico/Spanish and Nepal/Nepali, each with 8 localized pages.</li>
+        </ul>
+        <h2 class="case__h">Accessibility</h2>
+        <ul class="ticks">
+          <li>Semantic HTML5 landmarks, a skip link and one h1 per page.</li>
+          <li>Keyboard navigation, visible focus states, and ARIA attributes such as aria-expanded, aria-current and aria-live.</li>
+          <li>Descriptive alt text, closed captions, transcripts and a high-contrast design.</li>
+          <li>Responsive layout tested on desktop and mobile.</li>
+        </ul>
+        <h2 class="case__h">Tools</h2>
+        <p class="muted">Canva for the logo and illustrations, PowerPoint and Microsoft Clipchamp for the video and captions, CloudConvert for audio, and Google Translate for the first Spanish and Nepali drafts. Content is based on guidance from the FTC, CISA and FBI IC3.</p>
+        <div class="case__links">
+          <a class="btn btn--navy" href="https://github.com/Ojashwi-stha/PhishGuard-Website" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+      <div class="case__media">
+        <figure class="shot shot--wide">
+          <img src="assets/phishguard-site-demo-placeholder.svg" alt="Placeholder for the PhishGuard Awareness Site screen recording, coming soon" width="1280" height="720">
+          <figcaption>Screen recording of the quiz and language switcher (coming soon)</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+</body>
+</html>
